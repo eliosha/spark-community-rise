@@ -3,9 +3,9 @@ import { PageHero, Section, SectionHeading } from "@/components/site/Page";
 import youth from "@/assets/youth-skills.jpg";
 import environment from "@/assets/environment.jpg";
 
-const title = "Our Programs — Education, Livelihoods, Environment & Health | TIIF";
+const title = "Our Programs — Education, Livelihoods, Environment, Health & GBV | TIIF";
 const description =
-  "TIIF programs: education and skills, VSLA economic empowerment, environmental conservation, women and girls empowerment, and health, nutrition and GBV prevention.";
+  "TIIF programs: education and skills, VSLA economic empowerment, environmental conservation, women and girls empowerment, health and nutrition, and gender-based violence prevention and response.";
 
 export const Route = createFileRoute("/programs")({
   head: () => ({
@@ -39,7 +39,7 @@ function Programs() {
       <PageHero
         eyebrow="Our programs"
         title="Our Work"
-        intro="Five interconnected program areas that together build the capacity of a community to thrive."
+        intro="Six interconnected program areas that together build the capacity of a community to thrive."
       />
 
       <Section>
@@ -144,17 +144,51 @@ function Programs() {
           </div>
           <div className="rounded-xl border border-border bg-card p-7 shadow-soft">
             <p className="font-display text-xs font-bold uppercase tracking-[0.15em] text-primary">
-              E. Health, nutrition & GBV prevention
+              E. Health & nutrition
             </p>
-            <h2 className="mt-3 font-display text-xl font-bold">Healthier, safer households</h2>
+            <h2 className="mt-3 font-display text-xl font-bold">Healthier households</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               Health is linked to income, food security, and gender. Our approach emphasises
-              prevention, community participation, and access to information — and works towards
-              communities where women and girls can live safely and participate equally in social
-              and economic life.
+              prevention, community participation, maternal and child nutrition, and access to
+              reliable health information.
             </p>
           </div>
         </div>
+      </Section>
+
+      <Section>
+        <SectionHeading
+          eyebrow="F. Gender-based violence prevention & response"
+          title="Communities where women and girls live free from violence"
+          lead="Gender-based violence remains one of the biggest barriers to opportunity in the communities we serve. We treat GBV prevention and response as a program in its own right, not an add-on."
+        />
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
+          <div className="rounded-xl border border-border bg-card p-7 shadow-soft">
+            <h3 className="font-display text-lg font-bold">Prevention</h3>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Community dialogues, male engagement, school and youth outreach, and awareness on
+              rights and healthy relationships to challenge the norms that drive violence.
+            </p>
+          </div>
+          <div className="rounded-xl border border-border bg-card p-7 shadow-soft">
+            <h3 className="font-display text-lg font-bold">Response & referral</h3>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Confidential first-line support, psychosocial care, and referral pathways linking
+              survivors to health services, local leaders, police, and legal aid.
+            </p>
+          </div>
+          <div className="rounded-xl border border-border bg-card p-7 shadow-soft">
+            <h3 className="font-display text-lg font-bold">Economic safety</h3>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              Survivors and at-risk women are linked to VSLA groups, skills training, and income
+              opportunities, because financial dependence keeps many women trapped.
+            </p>
+          </div>
+        </div>
+        <p className="mt-8 rounded-lg border-l-4 border-gold bg-muted p-4 text-sm">
+          <strong>Our commitment:</strong> every TIIF program area includes GBV awareness, safe
+          reporting, and a do-no-harm standard for staff, volunteers, and partners.
+        </p>
       </Section>
     </>
   );
