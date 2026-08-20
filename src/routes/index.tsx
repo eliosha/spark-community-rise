@@ -6,6 +6,7 @@ import {
   Leaf,
   HeartPulse,
   Users,
+  ShieldCheck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Section, SectionHeading } from "@/components/site/Page";
@@ -56,6 +57,11 @@ const focusAreas = [
     icon: Users,
     title: "Gender Equality",
     text: "Empowering women and girls as agents of transformation.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "GBV Prevention & Response",
+    text: "Preventing gender-based violence and supporting survivors to recover safely.",
   },
 ];
 
@@ -131,7 +137,7 @@ function Home() {
       </Section>
 
       <Section tone="sand">
-        <SectionHeading eyebrow="Our focus areas" title="Five connected pathways" centered />
+        <SectionHeading eyebrow="Our focus areas" title="Six connected pathways" centered />
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {focusAreas.map((area) => (
             <Link
