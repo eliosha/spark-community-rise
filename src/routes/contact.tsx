@@ -97,7 +97,40 @@ function Contact() {
               Share your social media links and we will publish them here too.
             </p>
 
+            <div className="rounded-xl border border-border bg-card p-6 shadow-soft">
+              <h3 className="font-display text-base font-bold">Getting here</h3>
+              <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+                <li>
+                  <span className="font-medium text-foreground">From Kampala:</span> travel via
+                  Mbarara and Ntungamo to Rukungiri, then on to Kihihi Town (approx. 8–9 hours by
+                  road).
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">From Kabale / Bwindi:</span> take
+                  the Kanungu road through Butogota to Kihihi (approx. 2–3 hours).
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">By air:</span> scheduled flights
+                  land at Kihihi Airstrip, a short drive from the subcounty offices.
+                </li>
+                <li>
+                  <span className="font-medium text-foreground">Meeting us:</span> please call
+                  ahead on 0786762668 — the team is often out in the villages.
+                </li>
+              </ul>
+              <Button asChild variant="outline" className="mt-5 w-full">
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Kihihi%2C%20Kanungu%20District%2C%20Uganda"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Navigation className="size-4" />
+                  Get directions
+                </a>
+              </Button>
+            </div>
           </div>
+
 
           <form
             onSubmit={onSubmit}
