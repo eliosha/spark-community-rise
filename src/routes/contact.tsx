@@ -32,7 +32,7 @@ export const Route = createFileRoute("/contact")({
           "@type": "NGO",
           name: "The Inspired to Inspire Foundation",
           alternateName: "TIIF",
-          foundingDate: "2022",
+          foundingDate: "2021-03-02",
           email: "theinspiredtoinspireproject7@gmail.com",
           address: {
             "@type": "PostalAddress",
@@ -76,7 +76,7 @@ function Contact() {
                 The Inspired to Inspire Foundation (TIIF)
               </h2>
               <p className="mt-2 text-sm text-muted-foreground">
-                A community-based organization founded in 2022.
+                A community-based organization founded on 2 March 2021.
               </p>
             </div>
             <ul className="space-y-4 text-sm">

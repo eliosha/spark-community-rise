@@ -59,7 +59,7 @@ export function Footer() {
       <div className="border-t border-primary-foreground/15">
         <p className="mx-auto max-w-6xl px-4 py-5 text-xs opacity-70">
           &copy; {new Date().getFullYear()} The Inspired to Inspire Foundation (TIIF). A
-          community-based organization founded in 2022.
+          community-based organization founded on 2 March 2021.
         </p>
       </div>
     </footer>
