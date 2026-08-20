@@ -111,7 +111,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "NGO",
           name: "The Inspired to Inspire Foundation",
           alternateName: "TIIF",
-          foundingDate: "2022",
+          foundingDate: "2021-03-02",
           areaServed: "Kanungu District, Western Uganda",
         }),
       },

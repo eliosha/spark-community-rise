@@ -66,7 +66,7 @@ function Impact() {
             {[
               { n: "12", l: "Parishes" },
               { n: "134", l: "Villages" },
-              { n: "2022", l: "Founded" },
+              { n: "2021", l: "Founded" },
             ].map((s) => (
               <div
                 key={s.l}

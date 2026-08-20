@@ -4,7 +4,7 @@ import landscape from "@/assets/landscape-qenp.jpg";
 
 const title = "About Us — The Inspired to Inspire Foundation";
 const description =
-  "Founded in 2022 in Kihihi Subcounty, Kanungu District, TIIF believes people should not be limited by the circumstances into which they are born.";
+  "Founded on 2 March 2021 in Kihihi Subcounty, Kanungu District, TIIF believes people should not be limited by the circumstances into which they are born.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -43,7 +43,7 @@ function About() {
 
       <Section>
         <div className="grid gap-10 md:grid-cols-[1fr_1.2fr]">
-          <SectionHeading eyebrow="Our story" title="Founded in 2022, rooted in Kihihi" />
+          <SectionHeading eyebrow="Our story" title="Founded on 2 March 2021, rooted in Kihihi" />
           <Prose>
             <p>
               The Inspired to Inspire Foundation (TIIF) was established in Kihihi Subcounty, Kanungu
