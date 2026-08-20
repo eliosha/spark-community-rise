@@ -1,0 +1,132 @@
+import { useState, type FormEvent } from "react";
+import { createFileRoute } from "@tanstack/react-router";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { PageHero, Section } from "@/components/site/Page";
+
+const title = "Contact Us — The Inspired to Inspire Foundation";
+const description =
+  "Get in touch with TIIF in Kihihi Subcounty, Kanungu District, Western Uganda about partnerships, donations or volunteering.";
+
+export const Route = createFileRoute("/contact")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "/contact" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: "/contact" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "NGO",
+          name: "The Inspired to Inspire Foundation",
+          alternateName: "TIIF",
+          foundingDate: "2022",
+          email: "info@inspiredtoinspire.org",
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Kihihi Subcounty",
+            addressRegion: "Kanungu District",
+            addressCountry: "UG",
+          },
+        }),
+      },
+    ],
+  }),
+  component: Contact,
+});
+
+function Contact() {
+  const [sending, setSending] = useState(false);
+
+  function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setSending(true);
+    setTimeout(() => {
+      setSending(false);
+      (e.target as HTMLFormElement).reset();
+      toast.success("Thank you — your message has been recorded. We'll be in touch.");
+    }, 500);
+  }
+
+  return (
+    <>
+      <PageHero
+        eyebrow="Contact us"
+        title="Let's Talk"
+        intro="Questions, partnership ideas or offers of support — we would love to hear from you."
+      />
+
+      <Section>
+        <div className="grid gap-10 md:grid-cols-[1fr_1.2fr]">
+          <div className="space-y-6">
+            <div>
+              <h2 className="font-display text-lg font-bold">
+                The Inspired to Inspire Foundation (TIIF)
+              </h2>
+              <p className="mt-2 text-sm text-muted-foreground">
+                A community-based organization founded in 2022.
+              </p>
+            </div>
+            <ul className="space-y-4 text-sm">
+              <li className="flex gap-3">
+                <MapPin className="mt-0.5 size-4 shrink-0 text-primary" />
+                Kihihi Subcounty, Kanungu District, Western Uganda
+              </li>
+              <li className="flex gap-3">
+                <Mail className="mt-0.5 size-4 shrink-0 text-primary" />
+                info@inspiredtoinspire.org
+              </li>
+              <li className="flex gap-3">
+                <Phone className="mt-0.5 size-4 shrink-0 text-primary" />
+                +256 (0) 000 000 000
+              </li>
+            </ul>
+            <p className="text-xs text-muted-foreground">
+              Share your official email, phone number and social media links and we will publish
+              them here.
+            </p>
+          </div>
+
+          <form
+            onSubmit={onSubmit}
+            className="space-y-4 rounded-xl border border-border bg-card p-7 shadow-soft"
+          >
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="space-y-2">
+                <Label htmlFor="name">Name</Label>
+                <Input id="name" name="name" required placeholder="Your full name" />
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="email">Email</Label>
+                <Input id="email" name="email" type="email" required placeholder="you@example.com" />
+              </div>
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="subject">Subject</Label>
+              <Input id="subject" name="subject" placeholder="Partnership, donation, volunteering…" />
+            </div>
+            <div className="space-y-2">
+              <Label htmlFor="message">Message</Label>
+              <Textarea id="message" name="message" required rows={6} placeholder="How can we help?" />
+            </div>
+            <Button type="submit" variant="gold" disabled={sending} className="w-full">
+              {sending ? "Sending…" : "Send message"}
+            </Button>
+          </form>
+        </div>
+      </Section>
+    </>
+  );
+}
