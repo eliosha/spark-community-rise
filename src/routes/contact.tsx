@@ -94,9 +94,9 @@ function Contact() {
               </li>
             </ul>
             <p className="text-xs text-muted-foreground">
-              Share your official email, phone number and social media links and we will publish
-              them here.
+              Share your social media links and we will publish them here too.
             </p>
+
           </div>
 
           <form
