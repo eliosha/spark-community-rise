@@ -33,7 +33,7 @@ export const Route = createFileRoute("/contact")({
           name: "The Inspired to Inspire Foundation",
           alternateName: "TIIF",
           foundingDate: "2022",
-          email: "info@inspiredtoinspire.org",
+          email: "theinspiredtoinspireproject7@gmail.com",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Kihihi Subcounty",
@@ -86,11 +86,11 @@ function Contact() {
               </li>
               <li className="flex gap-3">
                 <Mail className="mt-0.5 size-4 shrink-0 text-primary" />
-                info@inspiredtoinspire.org
+                theinspiredtoinspireproject7@gmail.com
               </li>
               <li className="flex gap-3">
                 <Phone className="mt-0.5 size-4 shrink-0 text-primary" />
-                +256 (0) 000 000 000
+                0786762668
               </li>
             </ul>
             <p className="text-xs text-muted-foreground">

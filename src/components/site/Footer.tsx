@@ -46,11 +46,11 @@ export function Footer() {
             </li>
             <li className="flex gap-2">
               <Mail className="mt-0.5 size-4 shrink-0" />
-              info@inspiredtoinspire.org
+              theinspiredtoinspireproject7@gmail.com
             </li>
             <li className="flex gap-2">
               <Phone className="mt-0.5 size-4 shrink-0" />
-              +256 (0) 000 000 000
+              0786762668
             </li>
           </ul>
         </div>
