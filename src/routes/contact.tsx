@@ -159,7 +159,36 @@ function Contact() {
             </Button>
           </form>
         </div>
+
+        <div className="mt-10 overflow-hidden rounded-xl border border-border bg-card shadow-soft">
+          <div className="relative aspect-[16/9] w-full md:aspect-[21/9]">
+            <iframe
+              title="TIIF location map — Kihihi, Kanungu District, Uganda"
+              src="https://www.google.com/maps?q=Kihihi,%20Kanungu%20District,%20Uganda&output=embed"
+              className="absolute inset-0 size-full border-0"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+          <div className="flex flex-col items-start justify-between gap-4 border-t border-border p-5 sm:flex-row sm:items-center">
+            <p className="text-sm text-muted-foreground">
+              Kihihi Subcounty, Kanungu District, Western Uganda
+            </p>
+            <Button asChild variant="outline" size="sm">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Kihihi%2C%20Kanungu%20District%2C%20Uganda"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Navigation className="size-4" />
+                Get directions
+              </a>
+            </Button>
+          </div>
+        </div>
       </Section>
     </>
   );
 }
+
