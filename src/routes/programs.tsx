@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Section, SectionHeading } from "@/components/site/Page";
 import youth from "@/assets/youth-skills.jpg";
+import tailoring from "@/assets/tailoring-skills.jpg";
 import environment from "@/assets/environment.jpg";
 
 const title = "Our Programs — Education, Livelihoods, Environment, Health & GBV | TIIF";
