@@ -29,16 +29,31 @@ export const Route = createFileRoute("/contact")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "NGO",
+          "@type": ["NGO", "LocalBusiness", "Organization"],
           name: "The Inspired to Inspire Foundation",
           alternateName: "TIIF",
+          url: "https://spark-community-rise.lovable.app",
           foundingDate: "2021-03-02",
           email: "theinspiredtoinspireproject7@gmail.com",
+          telephone: "+256-786-762-668",
+          priceRange: "Free",
+          description:
+            "A community-based organization working with children, youth, women and households in Kihihi Subcounty, Kanungu District, Western Uganda.",
           address: {
             "@type": "PostalAddress",
-            addressLocality: "Kihihi Subcounty",
+            streetAddress: "Kihihi Subcounty",
+            addressLocality: "Kihihi",
             addressRegion: "Kanungu District",
             addressCountry: "UG",
+          },
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: "-0.7436",
+            longitude: "29.7000",
+          },
+          areaServed: {
+            "@type": "Place",
+            name: "Kihihi Subcounty, Kanungu District, Western Uganda",
           },
         }),
       },
