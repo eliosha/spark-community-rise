@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Section, SectionHeading } from "@/components/site/Page";
 import youth from "@/assets/youth-skills.jpg";
+import tailoring from "@/assets/tailoring-skills.jpg";
 import environment from "@/assets/environment.jpg";
 
 const title = "Our Programs — Education, Livelihoods, Environment, Health & GBV | TIIF";
@@ -65,14 +66,24 @@ function Programs() {
               with skills development opportunities between 2025 and 2030.
             </p>
           </div>
-          <img
-            src={youth}
-            alt="Young people learning digital skills on laptops in a training centre"
-            width={1200}
-            height={912}
-            loading="lazy"
-            className="rounded-xl object-cover shadow-lift"
-          />
+          <div className="space-y-4">
+            <img
+              src={youth}
+              alt="Young people learning digital skills on laptops in a training centre"
+              width={1200}
+              height={912}
+              loading="lazy"
+              className="rounded-xl object-cover shadow-lift"
+            />
+            <img
+              src={tailoring}
+              alt="Young mothers learning tailoring and garment-making skills in a community training centre"
+              width={1200}
+              height={912}
+              loading="lazy"
+              className="rounded-xl object-cover shadow-lift"
+            />
+          </div>
         </div>
       </Section>
 
