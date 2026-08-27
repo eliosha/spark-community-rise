@@ -100,7 +100,7 @@ function Donate() {
 
   function switchCurrency(next: Currency) {
     setCurrency(next);
-    setAmount(presets[next][1]);
+    setAmount(presets[next][1] ?? 50);
     setCustom("");
   }
 
