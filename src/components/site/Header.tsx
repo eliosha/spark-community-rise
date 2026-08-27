@@ -66,7 +66,12 @@ export function Header() {
 
       {open ? (
         <nav className="border-t border-border bg-background px-4 pb-4 lg:hidden">
-          {navItems.concat([{ to: "/get-involved", label: "Get Involved" }] as never).map(
+          {navItems
+            .concat([
+              { to: "/get-involved", label: "Get Involved" },
+              { to: "/donate", label: "Donate" },
+            ] as never)
+            .map(
             (item) => (
               <Link
                 key={item.to}
