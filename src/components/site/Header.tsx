@@ -47,8 +47,11 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button asChild variant="gold" size="sm" className="hidden sm:inline-flex">
+          <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex">
             <Link to="/get-involved">Get Involved</Link>
+          </Button>
+          <Button asChild variant="gold" size="sm" className="hidden sm:inline-flex">
+            <Link to="/donate">Donate</Link>
           </Button>
           <button
             type="button"
@@ -63,7 +66,12 @@ export function Header() {
 
       {open ? (
         <nav className="border-t border-border bg-background px-4 pb-4 lg:hidden">
-          {navItems.concat([{ to: "/get-involved", label: "Get Involved" }] as never).map(
+          {navItems
+            .concat([
+              { to: "/get-involved", label: "Get Involved" },
+              { to: "/donate", label: "Donate" },
+            ] as never)
+            .map(
             (item) => (
               <Link
                 key={item.to}

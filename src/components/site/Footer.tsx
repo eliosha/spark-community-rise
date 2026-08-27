@@ -24,6 +24,7 @@ export function Footer() {
               { to: "/programs", label: "Our Programs" },
               { to: "/impact", label: "Our Impact" },
               { to: "/get-involved", label: "Get Involved" },
+              { to: "/donate", label: "Donate" },
               { to: "/news", label: "News & Updates" },
             ].map((l) => (
               <li key={l.to}>

@@ -83,7 +83,7 @@ function formatAmount(currency: Currency, value: number) {
 function Donate() {
   const [currency, setCurrency] = useState<Currency>("USD");
   const [frequency, setFrequency] = useState<Frequency>("one-time");
-  const [amount, setAmount] = useState<number>(presets.USD[1]);
+  const [amount, setAmount] = useState<number>(presets.USD[1] ?? 50);
   const [custom, setCustom] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [pledge, setPledge] = useState<{
@@ -100,7 +100,7 @@ function Donate() {
 
   function switchCurrency(next: Currency) {
     setCurrency(next);
-    setAmount(presets[next][1]);
+    setAmount(presets[next][1] ?? 50);
     setCustom("");
   }
 
