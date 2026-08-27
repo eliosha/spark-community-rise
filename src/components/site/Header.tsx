@@ -47,8 +47,11 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button asChild variant="gold" size="sm" className="hidden sm:inline-flex">
+          <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex">
             <Link to="/get-involved">Get Involved</Link>
+          </Button>
+          <Button asChild variant="gold" size="sm" className="hidden sm:inline-flex">
+            <Link to="/donate">Donate</Link>
           </Button>
           <button
             type="button"
