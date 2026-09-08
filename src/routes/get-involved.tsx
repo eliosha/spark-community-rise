@@ -89,6 +89,52 @@ function GetInvolved() {
           </div>
         </div>
       </Section>
+
+      <Section>
+        <SectionHeading
+          eyebrow="Collaborators"
+          title="Our Partners"
+          lead="We are proud to work alongside organisations that share our commitment to climate action, community empowerment, and sustainable development."
+          centered
+        />
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            {
+              name: "Girls for Climate Action",
+              description:
+                "A youth-led movement advancing climate justice and equipping young people — especially girls and women — to lead environmental action in their communities.",
+              url: "https://girlsforclimateaction.org",
+            },
+            {
+              name: "CIVFUND",
+              description:
+                "A funding and capacity-building partner supporting community initiatives that create lasting social, economic, and environmental impact.",
+              url: "https://civfund.org",
+            },
+          ].map((partner) => (
+            <div
+              key={partner.name}
+              className="flex flex-col rounded-xl border border-border bg-card p-7 shadow-soft"
+            >
+              <span className="grid size-12 place-items-center rounded-lg bg-secondary text-primary">
+                <Globe className="size-5" />
+              </span>
+              <h3 className="mt-4 font-display text-lg font-bold text-primary">{partner.name}</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
+                {partner.description}
+              </p>
+              <a
+                href={partner.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+              >
+                Visit website <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          ))}
+        </div>
+      </Section>
     </>
   );
 }
