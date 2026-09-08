@@ -103,13 +103,11 @@ function GetInvolved() {
               name: "Girls for Climate Action",
               description:
                 "A youth-led movement advancing climate justice and equipping young people — especially girls and women — to lead environmental action in their communities.",
-              url: "https://girlsforclimateaction.org",
             },
             {
               name: "CIVFUND",
               description:
                 "A funding and capacity-building partner supporting community initiatives that create lasting social, economic, and environmental impact.",
-              url: "https://civfund.org",
             },
           ].map((partner) => (
             <div
@@ -123,14 +121,6 @@ function GetInvolved() {
               <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
                 {partner.description}
               </p>
-              <a
-                href={partner.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
-              >
-                Visit website <span aria-hidden="true">→</span>
-              </a>
             </div>
           ))}
         </div>
