@@ -356,6 +356,16 @@ function Donate() {
           ))}
         </div>
       </Section>
+
+      <Section>
+        <div className="mx-auto max-w-2xl">
+          <NewsletterSignup
+            source="donate"
+            heading="Stay connected with TIIF"
+            description="Subscribe for updates on how your support is creating change in Kihihi and beyond."
+          />
+        </div>
+      </Section>
     </>
   );
 }

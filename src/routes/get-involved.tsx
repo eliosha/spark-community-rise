@@ -126,6 +126,16 @@ function GetInvolved() {
           ))}
         </div>
       </Section>
+
+      <Section tone="sand">
+        <div className="mx-auto max-w-2xl">
+          <NewsletterSignup
+            source="get-involved"
+            heading="Stay updated on TIIF's work"
+            description="Get field updates, partnership opportunities, and stories of change delivered to your inbox."
+          />
+        </div>
+      </Section>
     </>
   );
 }
