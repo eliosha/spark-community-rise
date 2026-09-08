@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Handshake, HeartHandshake, Users, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section, SectionHeading } from "@/components/site/Page";
+import { NewsletterSignup } from "@/components/site/NewsletterSignup";
 
 const title = "Get Involved — Partner, Donate or Volunteer with TIIF";
 const description =
@@ -123,6 +124,16 @@ function GetInvolved() {
               </p>
             </div>
           ))}
+        </div>
+      </Section>
+
+      <Section tone="sand">
+        <div className="mx-auto max-w-2xl">
+          <NewsletterSignup
+            source="get-involved"
+            heading="Stay updated on TIIF's work"
+            description="Get field updates, partnership opportunities, and stories of change delivered to your inbox."
+          />
         </div>
       </Section>
     </>

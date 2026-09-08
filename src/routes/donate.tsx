@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { PageHero, Section, SectionHeading } from "@/components/site/Page";
+import { NewsletterSignup } from "@/components/site/NewsletterSignup";
 
 const title = "Donate — Support The Inspired to Inspire Foundation";
 const description =
@@ -353,6 +354,16 @@ function Donate() {
               <p className="mt-2 text-sm text-muted-foreground">{line.text}</p>
             </div>
           ))}
+        </div>
+      </Section>
+
+      <Section>
+        <div className="mx-auto max-w-2xl">
+          <NewsletterSignup
+            source="donate"
+            heading="Stay connected with TIIF"
+            description="Subscribe for updates on how your support is creating change in Kihihi and beyond."
+          />
         </div>
       </Section>
     </>
