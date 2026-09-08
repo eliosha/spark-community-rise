@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Handshake, HeartHandshake, Users } from "lucide-react";
+import { Handshake, HeartHandshake, Users, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section, SectionHeading } from "@/components/site/Page";
 
@@ -87,6 +87,42 @@ function GetInvolved() {
               monitoring, evaluation, accountability, transparency, and partnerships.
             </p>
           </div>
+        </div>
+      </Section>
+
+      <Section>
+        <SectionHeading
+          eyebrow="Collaborators"
+          title="Our Partners"
+          lead="We are proud to work alongside organisations that share our commitment to climate action, community empowerment, and sustainable development."
+          centered
+        />
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            {
+              name: "Girls for Climate Action",
+              description:
+                "A youth-led movement advancing climate justice and equipping young people — especially girls and women — to lead environmental action in their communities.",
+            },
+            {
+              name: "CIVFUND",
+              description:
+                "A funding and capacity-building partner supporting community initiatives that create lasting social, economic, and environmental impact.",
+            },
+          ].map((partner) => (
+            <div
+              key={partner.name}
+              className="flex flex-col rounded-xl border border-border bg-card p-7 shadow-soft"
+            >
+              <span className="grid size-12 place-items-center rounded-lg bg-secondary text-primary">
+                <Globe className="size-5" />
+              </span>
+              <h3 className="mt-4 font-display text-lg font-bold text-primary">{partner.name}</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
+                {partner.description}
+              </p>
+            </div>
+          ))}
         </div>
       </Section>
     </>
