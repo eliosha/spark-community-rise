@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Handshake, HeartHandshake, Users } from "lucide-react";
+import { Handshake, HeartHandshake, Users, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section, SectionHeading } from "@/components/site/Page";
 
