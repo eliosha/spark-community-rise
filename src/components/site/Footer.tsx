@@ -20,6 +20,7 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm">
             {[
               { to: "/about", label: "About Us" },
+              { to: "/team", label: "Our Team" },
               { to: "/approach", label: "Our Approach" },
               { to: "/programs", label: "Our Programs" },
               { to: "/impact", label: "Our Impact" },
