@@ -30,9 +30,10 @@ function TeamMemberCard({
 }: {
   name: string;
   role: string;
-  bio?: string;
+  bio?: string | undefined;
   featured?: boolean;
 }) {
+
   return (
     <div
       className={`rounded-xl border border-border bg-card p-6 shadow-soft ${
