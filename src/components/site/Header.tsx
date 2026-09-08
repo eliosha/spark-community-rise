@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 const navItems = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About Us" },
+  { to: "/team", label: "Our Team" },
   { to: "/approach", label: "Our Approach" },
   { to: "/programs", label: "Our Programs" },
   { to: "/impact", label: "Our Impact" },
