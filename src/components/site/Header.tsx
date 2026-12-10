@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
+import logoAsset from "@/assets/tiif-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
 
 const navItems = [
@@ -21,9 +22,13 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link to="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="grid size-10 place-items-center rounded-full bg-primary font-display text-sm font-bold text-primary-foreground">
-            TIIF
-          </span>
+          <img
+            src={logoAsset.url}
+            alt="The Inspired to Inspire Foundation (TIIF) logo"
+            width={1254}
+            height={1254}
+            className="size-11 shrink-0 rounded-lg object-contain"
+          />
           <span className="hidden leading-tight sm:block">
             <span className="block font-display text-sm font-bold">
               The Inspired to Inspire Foundation

@@ -1,12 +1,20 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, MapPin, Phone } from "lucide-react";
+import logoAsset from "@/assets/tiif-logo.png.asset.json";
 
 export function Footer() {
   return (
     <footer className="mt-auto bg-primary-deep text-primary-foreground">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
-          <p className="font-display text-lg font-bold">The Inspired to Inspire Foundation</p>
+          <img
+            src={logoAsset.url}
+            alt="The Inspired to Inspire Foundation (TIIF) logo"
+            width={1254}
+            height={1254}
+            className="size-20 rounded-xl object-contain"
+          />
+          <p className="mt-4 font-display text-lg font-bold">The Inspired to Inspire Foundation</p>
           <p className="mt-3 max-w-sm text-sm opacity-80">
             Inspiring people. Empowering communities. Creating sustainable futures in rural Western
             Uganda.
