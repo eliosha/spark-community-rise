@@ -1,16 +1,9 @@
 import { createServerFn } from "@tanstack/react-start";
-import { z } from "zod";
+import { subscribeSchema } from "./newsletter.schema";
 import { createClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
 
-const subscribeSchema = z.object({
-  email: z.string().trim().email({ message: "Please enter a valid email address" }).max(255),
-  source: z.string().trim().max(100).default("website"),
-});
-
-function createPublishableClient() {
-  const url = process.env['SUPABASE_URL']!;
-  const key = process.env['SUPABASE_PUBLISHABLE_KEY']!;
+function createPublishableClient(url: string, key: string) {
   return createClient<Database>(url, key, {
     auth: { persistSession: false },
     global: {
@@ -32,7 +25,10 @@ function createPublishableClient() {
 export const subscribeToNewsletter = createServerFn({ method: "POST" })
   .inputValidator((input) => subscribeSchema.parse(input))
   .handler(async ({ data }) => {
-    const supabase = createPublishableClient();
+    const url = process.env['SUPABASE_URL'];
+    const key = process.env['SUPABASE_PUBLISHABLE_KEY'];
+    if (!url || !key) throw new Error("Newsletter signup is temporarily unavailable. Please try again later.");
+    const supabase = createPublishableClient(url, key);
     const { error } = await supabase
       .from('newsletter_subscribers')
       .insert({ email: data.email, source: data.source });
@@ -41,7 +37,7 @@ export const subscribeToNewsletter = createServerFn({ method: "POST" })
       if (error.code === '23505') {
         return { success: true, message: "You're already subscribed — thank you!" };
       }
-      throw new Error(error.message);
+      throw new Error("We couldn't save your signup. Please try again later.");
     }
 
     return { success: true, message: "Thank you for subscribing to TIIF updates!" };
